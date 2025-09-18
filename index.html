@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="RU">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>MyPortfolio</title>
+		<link rel="shortcut icon" href="icons8-портфолио-100.png">
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<div class="wrapper">
+	 		<header class="header">
+				<div class="header-letf">
+					<img class="my_photo" src="20240606_234521.jpg" alt="my photo">
+					<div class="header_text">
+						<div class="my_name" data-i18n="headerName">Гетман Николай Денисович</div>
+						<div class="name_title" data-i18n="headerTitle">Junior Forntend Developer</div>
+					</div>
+				</div>
+				<div class="header-right"> 
+					<button id="english-russian_language">EN/RU</button>
+					<div class="sunAndNight">
+						<button id="button-theme">Theme</button>
+					</div>
+					<button id="buttonOnmouse">!</button>
+				</div>
+	 		</header>
+	 		<main class="main"><!--flex-container-->
+				<div class="container">
+					<div class="colapse-block active">
+						<div class="colapse-header" data-i18n="headerContentText1">1. Обо мне</div>
+						<div class="colapse-content">
+							<div class="content-inner" data-i18n="contentText1">
+								<p>Я начинающий фронтенд разработчик, мечтающий о крепкой позиции на it рынке.</p>
+								<p>Программирование ещё с малых лет привлекало меня, как и другие компьютерные технологии, меня вдохновляли аниме и фильмы жанра киберпанк 2000-х годов, но к сожалению в возрасте 15 лет, я побоялся сделать шаг на путь к своей мечте, выбрав другую техническую специальность.</p>
+								<p>Со временем проработав во многих сферах, понял что не могу заниматься чем-то только ради денег в итоге вспомнил о давно позабытой мечте, но на этот раз решил не сдаваться и покорять рынок цифровых технологий, с желанием вносить свой вклад в будущее человечества и бизнеса.</p>
+							</div>
+						</div>	
+					</div>
+					<div class="colapse-block">
+						<div class="colapse-header" data-i18n="headerContentText2">2. Стек технологий</div>
+						<div class="colapse-content">
+							<div class="content-inner" data-i18n="contentText2">
+								<p><strong>Действующий:</strong>HTML5, CSS, SCSS, JavaScript, React, GIT.</p>
+								<p><strong>Планирую выучить:</strong>Vue, TypeScript, Node.js, Webpack, Redux.</p>
+								<p><strong>Дополнительный:</strong>Figma, Tilda.</p>
+								<p>Я планирую дальше развиваться, получать более глубокие знания и навыки с этими инструментами.</p>
+							</div>
+						</div>
+					</div>
+					<div class="colapse-block">
+						<div class="colapse-header" data-i18n="headerContentText3">3. Мои проекты</div>
+						<div class="colapse-content">
+							<div class="content-inner" data-i18n="contentText3">
+								<ul>
+									<li>Коммерция</li>
+									<li>Лендинги и пр.</li>
+									<li>Пет проекты</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="colapse-block">
+						<div class="colapse-header" data-i18n="headerContentText4">4. Компании в которых работал</div>
+						<div class="colapse-content">
+							<div class="content-inner" data-i18n="contentText4">
+								<ul>
+									<li>Наименование</li>
+									<li>Что делал и чему научился</li>
+									<li>сколько лет отработал</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="colapse-block">
+						<div class="colapse-header" data-i18n="headerContentText5">5. Отзывы</div>
+						<div class="colapse-content">
+							<div class="content-inner" data-i18n="contentText5">
+								<p>Отзывы и проекты видоизменить</p>
+							</div>
+						</div>
+					</div>
+				</div>
+	 		</main>
+	 		<footer class="footer">
+				<div class="container_footer">
+					<div class="foter_contacts" data-i18n ="footerContacts">Мои контакты</div>
+			<br>
+			<ul>
+				<li>
+					<a class="links_footer" href="https://t.me/Helmut_Hoffmann" target="_blank" rel="noopener">Telegram</a>
+				</li>
+				<li>
+					<a class="links_footer" href="https://github.com/HelmutHoff" target="_blank" rel="noopener">Github</a>
+				</li>
+				<li>
+					<a class="links_footer" href="mailto:kolya2002getman@gmail.com" target="_blank" rel="noopener">Gmail</a>
+				</li>
+				</ul>
+				</div>
+				<div class="burger-container">
+					<div class="burger-menu">
+						<div class="burger-icon" id="burgerButton">
+							<span></span>
+							<span></span>
+							<span></span>
+						</div>
+						<div class="bropup-menu" id="dropupMenu">
+							<div class="social-share">
+								<h5>Поделиться</h5>
+								<div class="share-buttons">
+									<button class="share-btn Vk" type="button" data-social="vk" data-url="http://p888783.ihc.xyz/">Вконтакте</button>
+									<button class="share-btn Telegram" type="button" data-social="telegram" data-url="http://p888783.ihc.xyz/">Telegram</button>
+									<button class="share-btn Twitter" type="button" data-social="twitter" data-url="http://p888783.ihc.xyz/">Tvitter</button>
+									<button class="share-btn Viber" type="button" data-social="viber" data-url="http://p888783.ihc.xyz/">Viber</button>
+									<button class="share-btn WhatsApp" type="button" data-social="whatsapp" data-url="http://p888783.ihc.xyz/">WhatsApp</button>
+									<button class="share-btn Reddit" type="button" data-social="reddit" data-url="http://p888783.ihc.xyz/">Reddit</button>
+									<button class="share-btn Copy" type="button" id="copyButton">Скопировать</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+	 		</footer>
+		</div>
+	 	<script src="main.js"></script>
+	</body>
+</html>
