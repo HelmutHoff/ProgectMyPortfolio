@@ -119,17 +119,17 @@ const shareFunctions = {
     },
     twitter: (url) => {
         const text = 'Портфолио junior frontend developer';
-        window.open(`https://vk.com/share.php?url=${encodeURIComponent(url)}`, '_blank')
+        window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}`, '_blank')
     },
     viber: (url) => {
-        window.open(`https://vk.com/share.php?url=${encodeURIComponent(url)}`, '_blank')
+        window.open(`viber://forward?text=${encodeURIComponent(url)}`, '_blank')
     },
     whatsapp: (url) => {
         const text = 'Портфолио junior frontend developer';
-        window.open(`https://vk.com/share.php?url=${encodeURIComponent(url)}`, '_blank')
+        window.open(`https://wa.me/?text=${encodeURIComponent(url)}`, '_blank')
     },
     reddit: (url) => {
-        window.open(`https://vk.com/share.php?url=${encodeURIComponent(url)}`, '_blank')
+        window.open(`https://reddit.com/submit?url=${encodeURIComponent(url)}`, '_blank')
     }
 }   // скопировать ссылку проекта
 
@@ -151,8 +151,8 @@ document.getElementById('copyButton').addEventListener('click', function() {
         this.style.backround = '#4CAF50'
 
         setTimeout(() => {
-            this.textContent = originalText;
-            this.style.background = '';
+            this.textContent = originalText
+            this.style.background = ''
         }, 2000)
     }).catch(err => {
         console.error('Ошибка копирования:', err)
@@ -160,3 +160,35 @@ document.getElementById('copyButton').addEventListener('click', function() {
     })
 })
 
+function initPortfolioFilters() {
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            filterBtns.forEach(b => b.classList.remove('active'))
+            this.classList.add('active')
+            const filter = this.getAttribute('data-filter')
+            projectCards.forEach(card => {
+                if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                    card.style.display = 'block'
+                    setTimeout(() => {
+                        card.style.opacity = '1'
+                        card.style.transform = 'scale(1)'
+                    }, 50)
+                } else {
+                    card.style.opacity = '0'
+                    card.style.transform = 'scale(0.8)'
+                    setTimeout(() => {
+                        card.style.display = 'none'
+                    }, 300)
+                }
+            })
+        })
+    })
+}
+
+// Инициализация при загрузке
+document.addEventListener('DOMContentLoaded', function() {
+    initPortfolioFilters()
+})
